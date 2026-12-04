@@ -85,6 +85,16 @@ You can also drag any PNG/GIF from the unzipped folders onto a key.
 - **Can I use them for paid productions?** Yes. See [LICENSE.txt](LICENSE.txt).
 - **Can I re-upload them or include them in my own pack?** No. Please share the link to this page instead.
 
+## More packs
+
+Browse all packs on the **[showcase site](https://srdjankotarlic.github.io/stream-deck-icon-packs/)**. Each one has a free 20-key starter.
+
+| Pack | Made for |
+|---|---|
+| [North Pole Control: Christmas](https://github.com/srdjankotarlic/north-pole-control) | Christmas and holiday streams |
+| [On Air Control: OBS Studio](https://github.com/srdjankotarlic/on-air-control-obs) | OBS Studio streaming and recording |
+| [On Air Control: Resolume Arena](https://github.com/srdjankotarlic/on-air-control-resolume) | VJs and live visuals |
+
 ## Licence
 
 Free Starter: [LICENSE.txt](LICENSE.txt). Full edition: separate end-user licence included in the package.
