@@ -1,0 +1,28 @@
+ON AIR CONTROL (vMix EDITION) — FREE STARTER LICENSE (v1.0)
+================================================
+This licence covers the free 20-key "On Air Control — vMix Free Starter" pack.
+
+1. You MAY
+   - Use the 20 free icons on your own Stream Deck, Stream Deck Mobile,
+     Bitfocus Companion, Loupedeck/Touch Portal or similar control surfaces.
+   - Use them for personal AND commercial work: live streams, broadcasts,
+     corporate and live events, recorded video where your device is visible.
+   - Edit, recolour or resize them for your own setup.
+
+2. You MAY NOT
+   - Resell, re-upload, mirror or redistribute the icons or this pack (free or
+     paid), alone or inside another icon pack, profile, plugin or asset bundle.
+     Share the official download link instead.
+   - Use the icons in a logo or trademark, or claim the artwork as your own.
+
+3. The artwork is NOT open source. The GitHub repository that distributes this
+   free pack does not grant any rights beyond this licence.
+
+4. Independence
+   On Air Control is an independent product, not affiliated with, endorsed
+   by or sponsored by Elgato / Corsair, StudioCoast (vMix) or any software vendor whose product a
+   key may be used to control.
+
+5. Provided "as is", without warranty of any kind.
+
+© 2026 On Air Control Studio. All rights reserved.
