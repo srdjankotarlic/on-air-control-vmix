@@ -91,6 +91,7 @@ Browse all packs on the **[showcase site](https://srdjankotarlic.github.io/strea
 
 | Pack | Made for |
 |---|---|
+| [On Air Control: ATEM](https://github.com/srdjankotarlic/on-air-control-atem) | ATEM switchers in live production |
 | [North Pole Control: Christmas](https://github.com/srdjankotarlic/north-pole-control) | Christmas and holiday streams |
 | [On Air Control: OBS Studio](https://github.com/srdjankotarlic/on-air-control-obs) | OBS Studio streaming and recording |
 | [On Air Control: Resolume Arena](https://github.com/srdjankotarlic/on-air-control-resolume) | VJs and live visuals |
