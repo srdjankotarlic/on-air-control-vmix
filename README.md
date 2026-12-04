@@ -61,7 +61,7 @@
 
 ![All 120 keys (preview)](preview/full_120_preview.png)
 
-**How to get it ($12 one-time, launch price):** choose the **$12 one time** tier on [GitHub Sponsors](https://github.com/sponsors/srdjankotarlic). After payment you get a read-only invitation to the private download repository. Use a personal GitHub account; delivery may take some time. No subscription.
+**How to get it ($12 one-time, launch price):** [Open this product's $12 one-time tier on GitHub Sponsors](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691368). After payment you get a read-only invitation to the private download repository. Use a personal GitHub account; delivery may take some time. No subscription.
 
 ## Install in 60 seconds
 
